@@ -1,0 +1,5 @@
+{
+  "name": "Festival Stand Architect AI",
+  "description": "Generador de propuestas de diseño y conceptos para stands en festivales como Corona Capital, utilizando Gemini 2.5 Flash y Gemini 3 Pro Image.",
+  "requestFramePermissions": []
+}
